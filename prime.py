@@ -1,5 +1,6 @@
 import math
 
+# Determine whether the integer is prime.
 def is_prime(number):
     if number < 2:
         return True
